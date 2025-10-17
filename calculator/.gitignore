@@ -1,0 +1,33 @@
+# Исполняемые файлы
+calculator
+*.exe
+
+# Объектные файлы
+*.o
+*.obj
+
+# Файлы зависимостей
+*.d
+
+# Резервные копии
+*~
+*.bak
+*.swp
+
+# Сборка CMake (если будет использоваться)
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+Makefile
+
+# Файлы IDE
+.vscode/
+.idea/
+*.workspace
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
